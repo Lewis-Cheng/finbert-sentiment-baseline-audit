@@ -1,0 +1,21 @@
+name: finbert
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - jupyter
+  - pandas
+  - numpy
+  - nltk
+  - tqdm
+  - ipykernel
+  - pytorch>=1.10.0
+  - pip:
+    - transformers>=4.20.0
+    - scikit-learn>=0.24.0
+    - textblob
+    - flask
+    - flask-cors
